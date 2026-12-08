@@ -1,0 +1,6 @@
+{
+  "name": "CODEPATH – Interactive Programming Academy",
+  "description": "Learn. Practice. Code. Get Career Ready. An illustrated interactive programming textbook, practice quiz arena, structured learning journey, and technical & HR interview preparation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
